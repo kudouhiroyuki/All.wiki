@@ -9,3 +9,11 @@ BACKLOG-1 【XX画面】送信ボタンが押せなくなる<br>
 期限日：11月28日<br>
 予定時間：1h<br>
 実績時間：2h<br>
+
+#### Backlog複数人開発（1チケット当たり）<br>
+1. 親ブランチ作成（Backlog ID: CMS_DEFECT-98）<br>
+bugfix/CMS_DEFECT-983/983<br>
+2. 子課題+子ブランチ作成(backlog ID: CMS_DEFECT-002)<br>
+bugfix/CMS_DEFECT-983/984（親ブランチから切る）<br>
+3. 子課題+子ブランチ作成(backlog ID: CMS_DEFECT-003)<br>
+bugfix/CMS_DEFECT-983/985（親ブランチから切る）
